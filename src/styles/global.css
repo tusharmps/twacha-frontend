@@ -1,0 +1,176 @@
+/* ── Google Fonts loaded via index.html ── */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream: #F7F1E6;
+  --cream-dk: #EDE4D0;
+  --clay: #B35E28;
+  --clay-dk: #943F10;
+  --earth: #3A2719;
+  --earth-lt: #6B4A36;
+  --sage: #658A64;
+  --sage-lt: #E5EFDE;
+  --stone: #CFC2AF;
+  --warm: #FDFAF3;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--earth);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Buttons ── */
+.btn-p {
+  background: var(--clay); color: var(--warm); border: none; border-radius: 2px;
+  padding: .78rem 1.8rem; font-size: .72rem; letter-spacing: .15em;
+  text-transform: uppercase; cursor: pointer; font-family: var(--sans);
+  transition: all .22s; font-weight: 500;
+}
+.btn-p:hover { background: var(--clay-dk); transform: translateY(-1px); }
+.btn-p:disabled { background: var(--stone); cursor: not-allowed; transform: none; }
+
+.btn-g {
+  background: transparent; color: var(--earth); border: 1px solid var(--earth);
+  border-radius: 2px; padding: .78rem 1.8rem; font-size: .72rem; letter-spacing: .15em;
+  text-transform: uppercase; cursor: pointer; font-family: var(--sans);
+  transition: all .22s; font-weight: 400;
+}
+.btn-g:hover { background: var(--earth); color: var(--cream); }
+
+.btn-gl {
+  background: transparent; color: var(--warm); border: 1px solid rgba(253,250,243,.45);
+  border-radius: 2px; padding: .78rem 1.8rem; font-size: .72rem; letter-spacing: .15em;
+  text-transform: uppercase; cursor: pointer; font-family: var(--sans); transition: all .22s;
+}
+.btn-gl:hover { background: rgba(253,250,243,.1); border-color: var(--warm); }
+
+/* ── Nav links ── */
+.nav-lk {
+  font-size: .68rem; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--earth-lt); cursor: pointer; background: none; border: none;
+  transition: color .2s; padding: 0; font-family: var(--sans);
+}
+.nav-lk:hover, .nav-lk.active { color: var(--clay); }
+
+/* ── Cards ── */
+.cat-card {
+  background: var(--warm); border-radius: 3px; padding: 1.75rem 1.5rem;
+  cursor: pointer; transition: all .3s; border: 1px solid transparent;
+  position: relative; overflow: hidden;
+}
+.cat-card::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+  height: 2px; background: var(--clay); transform: scaleX(0);
+  transition: transform .3s ease; transform-origin: left;
+}
+.cat-card:hover { border-color: var(--stone); transform: translateY(-4px); }
+.cat-card:hover::after { transform: scaleX(1); }
+
+.prod-card {
+  background: var(--warm); border-radius: 3px; overflow: hidden;
+  border: 1px solid var(--stone); transition: all .3s;
+  display: flex; flex-direction: column; cursor: pointer;
+}
+.prod-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(58,39,25,.09);
+  border-color: var(--clay);
+}
+
+/* ── Filter buttons ── */
+.filter-btn {
+  border-radius: 2px; padding: .38rem 1.1rem; font-size: .68rem;
+  letter-spacing: .1em; text-transform: uppercase; cursor: pointer;
+  font-family: var(--sans); font-weight: 400; white-space: nowrap;
+  transition: all .2s; border: 1px solid var(--stone);
+  background: transparent; color: var(--earth-lt);
+}
+.filter-btn.on { background: var(--earth); color: var(--cream); border-color: var(--earth); }
+
+/* ── Footer links ── */
+.fl-lk {
+  font-size: .84rem; color: rgba(247,241,230,.65); cursor: pointer;
+  background: none; border: none; font-family: var(--sans);
+  padding: 0; transition: color .2s; font-weight: 300; text-align: left;
+}
+.fl-lk:hover { color: var(--clay); }
+
+/* ── Accordion ── */
+.accordion-hd {
+  width: 100%; display: flex; justify-content: space-between; align-items: center;
+  background: none; border: none; border-top: 1px solid var(--cream-dk);
+  padding: 1.25rem 0; cursor: pointer; font-family: var(--sans);
+}
+
+/* ── Image thumbs ── */
+.thumb { border: 2px solid transparent; border-radius: 3px; cursor: pointer; transition: border-color .2s; overflow: hidden; }
+.thumb.sel { border-color: var(--clay); }
+
+/* ── Qty buttons ── */
+.qty-btn {
+  width: 34px; height: 34px; border: 1px solid var(--stone); background: var(--warm);
+  border-radius: 2px; cursor: pointer; font-size: 1rem; display: flex;
+  align-items: center; justify-content: center; transition: all .2s;
+  font-family: var(--sans); color: var(--earth);
+}
+.qty-btn:hover { border-color: var(--clay); color: var(--clay); }
+
+/* ── Form inputs ── */
+.inp {
+  width: 100%; border: 1px solid var(--stone); border-radius: 2px;
+  padding: .7rem .9rem; font-family: var(--sans); font-size: .88rem;
+  color: var(--earth); background: var(--warm); outline: none;
+  transition: border-color .2s;
+}
+.inp:focus { border-color: var(--clay); }
+.inp.err { border-color: #C0392B; }
+
+.lbl {
+  font-size: .72rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--earth-lt); font-weight: 500; margin-bottom: .4rem; display: block;
+}
+
+/* ── Stars ── */
+.star { color: #B35E28; }
+
+/* ── Pillar accent ── */
+.pillar { border-left: 2px solid var(--clay); padding-left: 1.5rem; }
+
+/* ── Cart drawer ── */
+.drawer-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 200; }
+.drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; width: min(420px,100vw);
+  background: var(--warm); z-index: 201; display: flex; flex-direction: column;
+  box-shadow: -8px 0 32px rgba(0,0,0,.12); animation: slideIn .3s ease;
+}
+
+/* ── Skeleton loading ── */
+.skeleton {
+  background: linear-gradient(90deg, var(--cream-dk) 25%, var(--stone) 50%, var(--cream-dk) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 3px;
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── Animations ── */
+@keyframes slideIn { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+.fu  { animation: fadeUp .65s ease forwards; }
+.fu2 { animation: fadeUp .65s .15s ease both; }
+.fu3 { animation: fadeUp .65s .3s  ease both; }
+
+/* ── Responsive helpers ── */
+@media (max-width: 900px) {
+  .hm { display: none !important; }
+  .pdp-grid, .co-grid { grid-template-columns: 1fr !important; }
+  .sg, .fg { grid-template-columns: 1fr !important; gap: 2rem !important; }
+}
